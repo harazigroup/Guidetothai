@@ -20,17 +20,17 @@
 .gt-cta{display:flex;margin-bottom:56px;flex-wrap:wrap;column-gap:14px;row-gap:14px}
 .gt-dd-i{display:flex;padding-top:10px;padding-right:12px;padding-bottom:10px;padding-left:12px;align-items:center;border-top-left-radius:10px;border-top-right-radius:10px;border-bottom-left-radius:10px;border-bottom-right-radius:10px;color:#16246b;font-size:15px;font-weight:600;text-decoration:none}
 .gt-sec-soft{background-color:#f4f7fd}
-.gt-ph-visa{background-image:linear-gradient(180deg,rgba(10,18,60,.35),rgba(8,14,48,.9)), url(https://cdn.prod.website-files.com/6acb023f3ec8dceb8cd3949b/6acb089e1199ab5fcca47320_passport.jpg)}
-.gt-c1{background-image:linear-gradient(180deg,rgba(10,18,60,0) 35%,rgba(10,18,60,.88) 100%), url(https://cdn.prod.website-files.com/6acb023f3ec8dceb8cd3949b/6acb046b08b8632626e8a014_hospital-lobby.jpg);grid-row-end:span 2;grid-row-start:span 2}
+.gt-ph-visa{background-image:linear-gradient(180deg,rgba(10,18,60,.35),rgba(8,14,48,.9)), url(/assets/img/photos/passport.jpg)}
+.gt-c1{background-image:linear-gradient(180deg,rgba(10,18,60,0) 35%,rgba(10,18,60,.88) 100%), url(/assets/img/photos/hospital-lobby.jpg);grid-row-end:span 2;grid-row-start:span 2}
 .gt-dest{display:grid;column-gap:20px;row-gap:20px;grid-template-rows:auto;grid-template-columns:repeat(3,1fr)}
-.gt-c2{background-image:linear-gradient(180deg,rgba(10,18,60,0) 30%,rgba(10,18,60,.88) 100%), url(https://cdn.prod.website-files.com/6acb023f3ec8dceb8cd3949b/6acb047dd423991cbf649942_hospital-building.jpg)}
+.gt-c2{background-image:linear-gradient(180deg,rgba(10,18,60,0) 30%,rgba(10,18,60,.88) 100%), url(/assets/img/photos/hospital-building.jpg)}
 .gt-dcard{display:flex;overflow-x:hidden;overflow-y:hidden;height:460px;align-items:flex-end;border-top-left-radius:24px;border-top-right-radius:24px;border-bottom-left-radius:24px;border-bottom-right-radius:24px;background-position:50% 50%, 50% 50%;background-size:cover, cover;background-repeat:no-repeat, no-repeat;box-shadow:0 20px 40px -24px rgba(22,36,107,.45);transition:transform .4s ease,box-shadow .4s ease}
 .gt-band-inner{display:flex;flex-direction:column;align-items:center}
-.gt-c3{background-image:linear-gradient(180deg,rgba(10,18,60,0) 30%,rgba(10,18,60,.88) 100%), url(https://cdn.prod.website-files.com/6acb023f3ec8dceb8cd3949b/6acb047afd7b7753f35fd527_vip-car.jpg)}
+.gt-c3{background-image:linear-gradient(180deg,rgba(10,18,60,0) 30%,rgba(10,18,60,.88) 100%), url(/assets/img/photos/vip-car.jpg)}
 .gt-pk-grid{display:grid;align-items:stretch;column-gap:20px;row-gap:20px;grid-template-rows:auto;grid-template-columns:repeat(3,1fr)}
-.gt-d1{background-image:linear-gradient(180deg,rgba(10,18,60,0) 45%,rgba(10,18,60,.85) 100%), url(https://cdn.prod.website-files.com/6acb023f3ec8dceb8cd3949b/6acb0468e2de1966e9b4cd6f_bangkok-night.jpg)}
+.gt-d1{background-image:linear-gradient(180deg,rgba(10,18,60,0) 45%,rgba(10,18,60,.85) 100%), url(/assets/img/photos/bangkok-night.jpg)}
 .gt-band-h{margin-bottom:12px;color:#fff;font-size:48px;font-weight:800;font-family:Tajawal;margin-top:0;margin-right:0;margin-left:0}
-.gt-c4{background-image:linear-gradient(270deg,rgba(10,18,60,.88) 0%,rgba(10,18,60,.2) 70%), url(https://cdn.prod.website-files.com/6acb023f3ec8dceb8cd3949b/6acb04762ec28736e6093c3e_hotel.jpg);grid-column-end:span 2;grid-column-start:span 2}
+.gt-c4{background-image:linear-gradient(270deg,rgba(10,18,60,.88) 0%,rgba(10,18,60,.2) 70%), url(/assets/img/photos/hotel.jpg);grid-column-end:span 2;grid-column-start:span 2}
 .gt-pk{display:flex;padding-top:30px;padding-right:30px;padding-bottom:30px;padding-left:30px;flex-direction:column;column-gap:6px;row-gap:6px;border-top-style:solid;border-top-width:1px;border-top-color:#e6e9f3;border-right-style:solid;border-right-width:1px;border-right-color:#e6e9f3;border-bottom-style:solid;border-bottom-width:1px;border-bottom-color:#e6e9f3;border-left-style:solid;border-left-width:1px;border-left-color:#e6e9f3;border-top-left-radius:24px;border-top-right-radius:24px;border-bottom-left-radius:24px;border-bottom-right-radius:24px;background-color:#ffffff;transition:transform .3s ease,box-shadow .3s ease}
 .gt-band-p{margin-bottom:30px;color:#e3e8ff;font-size:20px;margin-top:0;margin-right:0;margin-left:0}
 .gt-card-body{max-width:520px;padding-top:28px;padding-right:28px;padding-bottom:28px;padding-left:28px;color:#fff}
@@ -38,7 +38,7 @@
 .gt-steps4{grid-template-rows:auto;grid-template-columns:repeat(4,1fr)}
 .gt-tag{display:inline-block;margin-bottom:12px;padding-top:5px;padding-right:14px;padding-bottom:5px;padding-left:14px;border-top-left-radius:999px;border-top-right-radius:999px;border-bottom-left-radius:999px;border-bottom-right-radius:999px;background-color:#f26a1b;color:#fff;font-size:13px;font-weight:700}
 .gt-svc-dot{display:flex;width:48px;height:48px;margin-bottom:6px;justify-content:center;align-items:center;border-top-left-radius:14px;border-top-right-radius:14px;border-bottom-left-radius:14px;border-bottom-right-radius:14px;color:#fff;font-size:18px;font-weight:800}
-.gt-ph-tour{background-image:linear-gradient(180deg,rgba(10,18,60,.25),rgba(8,14,48,.88)), url(https://cdn.prod.website-files.com/6acb023f3ec8dceb8cd3949b/6acb0474ee76a28b313d0abd_krabi.jpg)}
+.gt-ph-tour{background-image:linear-gradient(180deg,rgba(10,18,60,.25),rgba(8,14,48,.88)), url(/assets/img/photos/krabi.jpg)}
 .gt-foot-grid{display:grid;column-gap:40px;row-gap:40px;grid-template-columns:1.4fr 1fr 1fr;grid-template-rows:auto}
 .gt-btn-ghost{display:inline-block;padding-top:14px;padding-right:28px;padding-bottom:14px;padding-left:28px;border-top-style:solid;border-top-width:1.5px;border-top-color:rgba(255,255,255,.55);border-right-style:solid;border-right-width:1.5px;border-right-color:rgba(255,255,255,.55);border-bottom-style:solid;border-bottom-width:1.5px;border-bottom-color:rgba(255,255,255,.55);border-left-style:solid;border-left-width:1.5px;border-left-color:rgba(255,255,255,.55);border-top-left-radius:999px;border-top-right-radius:999px;border-bottom-left-radius:999px;border-bottom-right-radius:999px;color:#fff;font-size:17px;font-weight:700;text-decoration:none;transition:background-color .25s,transform .25s}
 .gt-h3{margin-bottom:8px;color:#fff;font-size:28px;font-weight:800;font-family:Tajawal;margin-top:0;margin-right:0;margin-left:0}
@@ -55,7 +55,7 @@
 .gt-regs{display:flex;margin-top:26px;flex-wrap:wrap;column-gap:14px;row-gap:14px}
 .gt-trust-item{padding-left:20px}
 .gt-chips{display:flex;margin-top:28px;flex-wrap:wrap;column-gap:12px;row-gap:12px}
-.gt-ph-ship{background-image:linear-gradient(180deg,rgba(10,18,60,.25),rgba(8,14,48,.88)), url(https://cdn.prod.website-files.com/6acb023f3ec8dceb8cd3949b/6acb0899fd7b7753f3603305_cargo.jpg)}
+.gt-ph-ship{background-image:linear-gradient(180deg,rgba(10,18,60,.25),rgba(8,14,48,.88)), url(/assets/img/photos/cargo.jpg)}
 .gt-dot-c{background-image:linear-gradient(135deg,#12a3b4,#2bc4b0)}
 .gt-hosp-i{padding-top:22px;padding-right:22px;padding-bottom:22px;padding-left:22px;border-top-style:solid;border-top-width:1px;border-top-color:#e6e9f3;border-right-style:solid;border-right-width:1px;border-right-color:#e6e9f3;border-bottom-style:solid;border-bottom-width:1px;border-bottom-color:#e6e9f3;border-left-style:solid;border-left-width:1px;border-left-color:#e6e9f3;border-top-left-radius:16px;border-top-right-radius:16px;border-bottom-left-radius:16px;border-bottom-right-radius:16px;background-color:#ffffff;direction:ltr;color:#16246b;font-size:18px;font-weight:700;text-align:center}
 .gt-hdr-actions{display:flex;align-items:center;column-gap:16px;row-gap:16px}
@@ -72,13 +72,13 @@
 .gt-trust-txt{color:#c9d1f5;font-size:15px}
 .gt-wrap{max-width:1200px;margin-right:auto;margin-left:auto;padding-right:24px;padding-left:24px;margin-top:0;margin-bottom:0;padding-top:0;padding-bottom:0}
 .gt-more{margin-top:auto;padding-top:8px;color:#f26a1b;font-size:15px;font-weight:700}
-.gt-d2{background-image:linear-gradient(180deg,rgba(10,18,60,0) 45%,rgba(10,18,60,.85) 100%), url(https://cdn.prod.website-files.com/6acb023f3ec8dceb8cd3949b/6acb046ef993e067e0e7f9e8_phuket.jpg)}
+.gt-d2{background-image:linear-gradient(180deg,rgba(10,18,60,0) 45%,rgba(10,18,60,.85) 100%), url(/assets/img/photos/phuket.jpg)}
 .gt-menu{display:flex;max-width:1200px;margin-right:auto;margin-left:auto;padding-top:4px;padding-right:18px;padding-bottom:10px;padding-left:18px;column-gap:6px;row-gap:6px;white-space:nowrap;margin-top:0;margin-bottom:0;overflow-x:auto}
 .gt-ltr{direction:ltr;text-align:start}
 .gt-ph-inner{width:100%;max-width:1200px;margin-right:auto;margin-left:auto;padding-top:110px;padding-right:24px;padding-bottom:56px;padding-left:24px;margin-top:0;margin-bottom:0}
 .gt-reg-v{direction:ltr;color:#16246b;font-size:22px;font-weight:800;letter-spacing:.5px;text-align:start}
 .gt-steps{display:grid;column-gap:18px;row-gap:18px;grid-template-rows:auto;grid-template-columns:repeat(5,1fr)}
-.gt-d3{background-image:linear-gradient(180deg,rgba(10,18,60,0) 45%,rgba(10,18,60,.85) 100%), url(https://cdn.prod.website-files.com/6acb023f3ec8dceb8cd3949b/6acb0474ee76a28b313d0abd_krabi.jpg)}
+.gt-d3{background-image:linear-gradient(180deg,rgba(10,18,60,0) 45%,rgba(10,18,60,.85) 100%), url(/assets/img/photos/krabi.jpg)}
 .gt-ph-h{max-width:780px;margin-bottom:16px;color:#fff;font-size:54px;line-height:1.25;font-weight:800;font-family:Tajawal;margin-top:0;margin-right:0;margin-left:0}
 .gt-pk-name{color:#16246b;font-size:23px;font-weight:800;font-family:Tajawal;margin-top:0;margin-right:0;margin-bottom:0;margin-left:0}
 .gt-why{display:grid;column-gap:16px;row-gap:16px;grid-template-columns:1fr 1fr;grid-template-rows:auto}
@@ -86,13 +86,13 @@
 .gt-dbody{padding-top:26px;padding-right:26px;padding-bottom:26px;padding-left:26px;color:#fff}
 .gt-pk-price{margin-top:4px;margin-bottom:14px;color:#12a3b4;font-size:18px;font-weight:700;margin-right:0;margin-left:0}
 .gt-why-item{padding-top:24px;padding-right:24px;padding-bottom:24px;padding-left:24px;border-top-style:solid;border-top-width:4px;border-top-color:#f26a1b;border-top-left-radius:20px;border-top-right-radius:20px;border-bottom-left-radius:20px;border-bottom-right-radius:20px;background-color:#ffffff;box-shadow:0 16px 30px -24px rgba(22,36,107,.4)}
-.gt-ph-med{background-image:linear-gradient(180deg,rgba(10,18,60,.35),rgba(8,14,48,.9)), url(https://cdn.prod.website-files.com/6acb023f3ec8dceb8cd3949b/6acb047dd423991cbf649942_hospital-building.jpg)}
+.gt-ph-med{background-image:linear-gradient(180deg,rgba(10,18,60,.35),rgba(8,14,48,.9)), url(/assets/img/photos/hospital-building.jpg)}
 .gt-pk-li{padding-top:9px;padding-bottom:9px;border-top-style:solid;border-top-width:1px;border-top-color:#eef1f8;color:#3c4570;font-size:16px;padding-right:0;padding-left:0}
 .gt-pk-btn{display:block;margin-top:auto;padding-top:14px;padding-right:14px;padding-bottom:14px;padding-left:14px;border-top-left-radius:14px;border-top-right-radius:14px;border-bottom-left-radius:14px;border-bottom-right-radius:14px;background-color:#16246b;color:#fff;font-size:17px;font-weight:700;text-align:center;text-decoration:none;transition:background-color .25s}
 .gt-pk-btn-o{background-color:#f26a1b}
-.gt-ph-biz{background-image:linear-gradient(180deg,rgba(10,18,60,.35),rgba(8,14,48,.9)), url(https://cdn.prod.website-files.com/6acb023f3ec8dceb8cd3949b/6acb089b1efce99d358973b3_office.jpg)}
+.gt-ph-biz{background-image:linear-gradient(180deg,rgba(10,18,60,.35),rgba(8,14,48,.9)), url(/assets/img/photos/office.jpg)}
 .gt-head{max-width:680px;margin-bottom:44px}
-.gt-ph-pk{min-height:380px;background-image:linear-gradient(180deg,rgba(10,18,60,.3),rgba(8,14,48,.9)), url(https://cdn.prod.website-files.com/6acb023f3ec8dceb8cd3949b/6acb046ef993e067e0e7f9e8_phuket.jpg)}
+.gt-ph-pk{min-height:380px;background-image:linear-gradient(180deg,rgba(10,18,60,.3),rgba(8,14,48,.9)), url(/assets/img/photos/phuket.jpg)}
 .gt-mi{padding-top:7px;padding-right:14px;padding-bottom:7px;padding-left:14px;flex-grow:0;flex-shrink:0;flex-basis:auto;border-top-left-radius:999px;border-top-right-radius:999px;border-bottom-left-radius:999px;border-bottom-right-radius:999px;color:#3c4570;font-size:15px;font-weight:500;text-decoration:none;transition:background-color .2s,color .2s}
 .gt-eyebrow{margin-bottom:10px;color:#12a3b4;font-size:16px;font-weight:800}
 .gt-nav{position:sticky;z-index:50;border-bottom-style:solid;border-bottom-width:1px;border-bottom-color:#e6e9f3;background-color:rgba(255,255,255,.94);backdrop-filter:blur(12px);direction:rtl;top:0;font-family:Tajawal}
@@ -108,7 +108,7 @@
 .gt-sub{color:#5a6390;font-size:19px;line-height:1.8;margin-top:0;margin-right:0;margin-bottom:0;margin-left:0}
 .gt-h4{margin-bottom:6px;color:#16246b;font-size:20px;font-weight:800;font-family:Tajawal;margin-top:0;margin-right:0;margin-left:0}
 .gt-brand{direction:ltr;font-size:26px;font-weight:800;letter-spacing:-.5px;text-decoration:none}
-.gt-ph-vip{background-image:linear-gradient(180deg,rgba(10,18,60,.35),rgba(8,14,48,.9)), url(https://cdn.prod.website-files.com/6acb023f3ec8dceb8cd3949b/6acb08930ebe54f4c0058ef1_airport.jpg)}
+.gt-ph-vip{background-image:linear-gradient(180deg,rgba(10,18,60,.35),rgba(8,14,48,.9)), url(/assets/img/photos/airport.jpg)}
 .gt-cards{display:grid;grid-auto-rows:300px;column-gap:20px;row-gap:20px;grid-template-columns:1.3fr 1fr;grid-template-rows:300px 300px 300px}
 .gt-step-p{color:#5a6390;font-size:16px;line-height:1.7;margin-top:0;margin-right:0;margin-bottom:0;margin-left:0}
 .gt-b1{color:#16246b}
@@ -118,14 +118,14 @@
 .gt-b2{color:#12a3b4}
 .gt-box{padding-top:36px;padding-right:36px;padding-bottom:36px;padding-left:36px;border-top-left-radius:24px;border-top-right-radius:24px;border-bottom-left-radius:24px;border-bottom-right-radius:24px;background-color:#f4f7fd}
 .gt-note{margin-top:24px;padding-top:14px;padding-right:18px;padding-bottom:14px;padding-left:18px;border-top-left-radius:12px;border-top-right-radius:12px;border-bottom-left-radius:12px;border-bottom-right-radius:12px;background-color:#f4f7fd;color:#5a6390;font-size:15px;margin-right:0;margin-bottom:0;margin-left:0}
-.gt-hero{position:relative;display:flex;min-height:88vh;align-items:flex-end;background-image:linear-gradient(180deg,rgba(10,18,60,.25) 0%,rgba(10,18,60,.55) 45%,rgba(8,14,48,.92) 100%), url(https://cdn.prod.website-files.com/6acb023f3ec8dceb8cd3949b/6acb0462c816eb85bbafeb8b_hero-bangkok.jpg);background-position:50% 50%, 50% 50%;background-size:cover, cover;background-repeat:no-repeat, no-repeat;font-family:Tajawal;color:#fff}
+.gt-hero{position:relative;display:flex;min-height:88vh;align-items:flex-end;background-image:linear-gradient(180deg,rgba(10,18,60,.25) 0%,rgba(10,18,60,.55) 45%,rgba(8,14,48,.92) 100%), url(/assets/img/photos/hero-bangkok.jpg);background-position:50% 50%, 50% 50%;background-size:cover, cover;background-repeat:no-repeat, no-repeat;font-family:Tajawal;color:#fff}
 .gt-b3{color:#f26a1b}
 .gt-foot-grid4{display:grid;column-gap:36px;row-gap:36px;grid-template-columns:1.4fr 1fr 1fr 1fr;grid-template-rows:auto}
 .gt-box-dark{background-image:linear-gradient(135deg,#16246b,#1f3fa8)}
 .gt-hero-inner{width:100%;max-width:1200px;margin-right:auto;margin-left:auto;padding-top:120px;padding-right:24px;padding-bottom:56px;padding-left:24px;margin-top:0;margin-bottom:0}
 .gt-links{display:flex;column-gap:28px;row-gap:28px}
-.gt-ph-fly{background-image:linear-gradient(180deg,rgba(10,18,60,.25),rgba(8,14,48,.88)), url(https://cdn.prod.website-files.com/6acb023f3ec8dceb8cd3949b/6acb08a133e846e23b490788_plane.jpg)}
-.gt-band{padding-top:120px;padding-right:0;padding-bottom:120px;padding-left:0;background-image:linear-gradient(180deg,rgba(10,18,60,.55),rgba(10,18,60,.8)), url(https://cdn.prod.website-files.com/6acb023f3ec8dceb8cd3949b/6acb046ef993e067e0e7f9e8_phuket.jpg);background-position:50% 50%, 50% 50%;background-size:cover, cover;background-repeat:no-repeat, no-repeat;background-attachment:fixed;font-family:Tajawal;color:#fff;text-align:center}
+.gt-ph-fly{background-image:linear-gradient(180deg,rgba(10,18,60,.25),rgba(8,14,48,.88)), url(/assets/img/photos/plane.jpg)}
+.gt-band{padding-top:120px;padding-right:0;padding-bottom:120px;padding-left:0;background-image:linear-gradient(180deg,rgba(10,18,60,.55),rgba(10,18,60,.8)), url(/assets/img/photos/phuket.jpg);background-position:50% 50%, 50% 50%;background-size:cover, cover;background-repeat:no-repeat, no-repeat;background-attachment:fixed;font-family:Tajawal;color:#fff;text-align:center}
 .gt-link:hover{color:#f26a1b}
 .gt-btn:hover{background-color:#e05a0c;box-shadow:0 16px 30px -12px rgba(242,106,27,.85);transform:translateY(-3px)}
 .gt-svc:hover{border-top-color:#12a3b4;border-right-color:#12a3b4;border-bottom-color:#12a3b4;border-left-color:#12a3b4;box-shadow:0 22px 40px -26px rgba(22,36,107,.6);transform:translateY(-6px)}
