@@ -20,3 +20,32 @@ name, WhatsApp, flight, date/time, airport, travellers, hotel, bags and notes. S
 ## Change prices
 Edit `PACKAGES` in `functions/gtt-checkout/index.ts` (and the prices shown in `content/pages/*/vip-booking.html`,
 `content/pages/*/vip-airport.html` and `assets/js/vip-checkout.js`), then redeploy the function.
+
+
+# Driver partners: registration + KYC review (/drivers/ and /admin/drivers/)
+
+Arabic-speaking drivers register at `/drivers/` (EN / AR / TH). The form posts to the `gtt-driver-apply`
+Edge Function, which checks the files (type, real file signature, max 5 MB), stores them in the PRIVATE
+Storage bucket `driver-kyc` and saves the application in `driver_applications` with status `pending`.
+Visitors have no direct access to the table or the bucket. You review at `/admin/drivers/`
+(signed-in admins only; not in the sitemap, blocked in robots.txt, `noindex`).
+
+## Switch it on (one time) — use a dedicated Supabase project for guidetothai
+1. Create the project (region Singapore is closest to Thailand).
+2. SQL editor → run `migrations/001_drivers.sql`.
+3. Edge Functions → deploy `functions/gtt-driver-apply/index.ts` with **Verify JWT turned OFF**.
+4. Authentication → Users → *Add user* (your email + a strong password). Then in the SQL editor:
+   `insert into public.admins (user_id) select id from auth.users where email = 'YOUR-EMAIL';`
+   Also turn off public sign-ups: Authentication → Sign In / Providers → disable "Allow new users to sign up".
+5. In `site.yml` fill `drivers.apply_url`, `drivers.supabase_url`, `drivers.supabase_anon_key`
+   (the anon/publishable key is meant to be public; Row Level Security protects the data) and commit.
+
+## Review workflow
+Open `/admin/drivers/` → check each document (opens through a 2-minute signed link) → Approve / Needs info / Reject
+(a note is required for the last two). "Delete all data" permanently removes the record and its files
+(use it for rejected applicants or when a driver asks for deletion, as promised in the consent text).
+
+## Privacy notes
+- Only the documents and the details needed for verification are collected; ID numbers are not copied into columns.
+- Consent time and version are saved with each application (`consent_at`, `consent_version`).
+- Keep the repo private-data-free: never commit keys. The Edge Function reads the service-role key from its own environment.

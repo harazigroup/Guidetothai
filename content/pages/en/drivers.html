@@ -1,0 +1,40 @@
+---
+title: "Drive with guidetothai – driver registration | guidetothai"
+description: "Arabic-speaking drivers in Thailand: register your details and documents. We verify every driver (KYC) before approving airport, hospital and tour transfers."
+image: office
+---
+<section class="gt-ph gt-ph-vip gt-ph-sm"><div class="gt-ph-inner"><div class="gt-pill">Driver partners</div><h1 class="gt-ph-h">Drive with guidetothai</h1><p class="gt-ph-p">Arabic-speaking driver in Thailand? Register your details and documents. After we verify you, you can receive airport, hospital and tour transfers from our Gulf clients.</p></div></section>
+<section class="gt-sec"><div class="gt-wrap gt-dr-wrap">
+<div class="gt-dr-req"><h2 class="gt-co-h">What we need</h2><ul><li>Valid Thai driving licence</li><li>Passport or national ID, and a selfie holding it</li><li>Vehicle registration (blue book)</li><li>Proof the vehicle may carry paying passengers in Thailand (tourist transport permit / commercial registration)</li><li>Passenger insurance (recommended) and a clear photo of the vehicle</li></ul><p class="gt-co-note">Only vehicles that are legally registered to carry paying passengers can be approved. If you are not sure, message us on WhatsApp first.</p></div>
+<div id="gt-dr" data-fn="{{drivers_apply_url}}" data-lang="en" data-wa="{{whatsapp}}">
+<form id="gt-dr-form" novalidate>
+<h2 class="gt-co-h">1. Personal details</h2>
+<div class="gt-co-fields">
+<label class="gt-co-fld"><span>Full name (as in passport) *</span><input name="full_name" type="text" required minlength="3" maxlength="100" autocomplete="name"></label>
+<label class="gt-co-fld"><span>Nationality</span><input name="nationality" type="text" maxlength="60"></label>
+<label class="gt-co-fld"><span>WhatsApp number *</span><input name="phone" type="tel" required placeholder="+66 xx xxx xxxx" autocomplete="tel" dir="ltr"></label>
+<label class="gt-co-fld"><span>Email (optional)</span><input name="email" type="email" maxlength="120" autocomplete="email" dir="ltr"></label>
+<label class="gt-co-fld"><span>City / base</span><input name="city" type="text" maxlength="80"></label>
+<label class="gt-co-fld"><span>Years of driving experience</span><input name="experience_years" type="number" min="0" max="60"></label>
+</div>
+<div class="gt-co-fld gt-dr-langs"><span>Languages you speak</span><div class="gt-dr-chks"><label class="gt-dr-chk"><input type="checkbox" name="languages" value="Arabic" checked> <span>Arabic</span></label><label class="gt-dr-chk"><input type="checkbox" name="languages" value="English"> <span>English</span></label><label class="gt-dr-chk"><input type="checkbox" name="languages" value="Thai"> <span>Thai</span></label><label class="gt-dr-chk"><input type="checkbox" name="languages" value="Other"> <span>Other</span></label></div></div>
+<h2 class="gt-co-h">2. Vehicle</h2>
+<div class="gt-co-fields">
+<label class="gt-co-fld"><span>Vehicle type (e.g. Toyota Alphard, Fortuner, Camry)</span><input name="vehicle_type" type="text" maxlength="60"></label>
+<label class="gt-co-fld"><span>Licence plate</span><input name="vehicle_plate" type="text" maxlength="20"></label>
+<label class="gt-co-fld"><span>Passenger seats</span><input name="seats" type="number" min="1" max="60"></label>
+</div>
+<label class="gt-dr-chk gt-dr-permit"><input type="checkbox" name="has_permit" value="yes"> <span>The vehicle has a tourist transport permit / commercial registration</span></label>
+<h2 class="gt-co-h">3. Documents</h2>
+<p class="gt-co-note">JPG, PNG, WEBP or PDF · up to 5 MB each · required documents are marked *</p>
+<div class="gt-co-fields"><label class="gt-co-fld"><span>Passport or national ID *</span><input type="file" name="id_doc" accept="image/jpeg,image/png,image/webp,application/pdf" required></label><label class="gt-co-fld"><span>Selfie holding your ID *</span><input type="file" name="selfie" accept="image/jpeg,image/png,image/webp,application/pdf" required></label><label class="gt-co-fld"><span>Thai driving licence *</span><input type="file" name="license" accept="image/jpeg,image/png,image/webp,application/pdf" required></label><label class="gt-co-fld"><span>Vehicle registration (blue book) *</span><input type="file" name="vehicle_reg" accept="image/jpeg,image/png,image/webp,application/pdf" required></label><label class="gt-co-fld"><span>Tourist transport permit / commercial registration</span><input type="file" name="permit" accept="image/jpeg,image/png,image/webp,application/pdf"></label><label class="gt-co-fld"><span>Passenger insurance</span><input type="file" name="insurance" accept="image/jpeg,image/png,image/webp,application/pdf"></label><label class="gt-co-fld"><span>Photo of the vehicle</span><input type="file" name="vehicle_photo" accept="image/jpeg,image/png,image/webp,application/pdf"></label></div>
+<label class="gt-co-fld gt-co-wide"><span>Anything else we should know (optional)</span><input name="notes" type="text" maxlength="600"></label>
+<input type="text" name="website" class="gt-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<label class="gt-co-terms"><input type="checkbox" name="consent" required> <span>I agree that guidetothai (Al Harazi Group Co., Ltd.) may collect and process my personal data and ID documents to verify my identity and eligibility as a driver partner. They are stored securely, seen only by authorised staff, and I can ask for them to be deleted at any time on WhatsApp.</span></label>
+<p id="gt-dr-err" class="gt-co-err" hidden></p>
+<button id="gt-dr-submit" class="gt-btn gt-co-btn" type="submit">Submit application</button>
+</form>
+<div id="gt-dr-done" class="gt-co-done" hidden><h2 class="gt-co-h">Application received</h2><p id="gt-dr-done-p"></p></div>
+<script type="application/json" id="gt-dr-i18n">{"sending": "Sending…", "submit": "Submit application", "ok_p": "Your reference is {ref}. We review applications within a few working days and will contact you on WhatsApp.", "err_gen": "Could not send the application. Please check the fields and try again, or message us on WhatsApp.", "err_big": "A file is too large (maximum 5 MB).", "err_type": "Unsupported file. Use JPG, PNG, WEBP or PDF.", "err_many": "Too many applications from this number today. Please try again tomorrow.", "wa_text": "Hello guidetothai, I am a driver in Thailand and would like to register as a driver partner.", "wa_btn": "Register on WhatsApp instead"}</script>
+</div></div></section>
+<script src="/assets/js/driver-apply.js" defer></script>

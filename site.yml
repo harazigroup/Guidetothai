@@ -22,6 +22,13 @@ payments:
   stripe_publishable_key: ""
   checkout_url: "https://lmwpilpcuxyzpygylclq.supabase.co/functions/v1/gtt-checkout"
 
+# Driver partners (/drivers/ registration + /admin/drivers/ review). Fill these after creating the
+# guidetothai Supabase project (see supabase/README.md). While apply_url is empty the form sends a WhatsApp message instead.
+drivers:
+  apply_url: ""        # https://<project-ref>.supabase.co/functions/v1/gtt-driver-apply
+  supabase_url: ""     # https://<project-ref>.supabase.co
+  supabase_anon_key: ""  # the PUBLISHABLE / anon key (safe to publish; RLS protects the data)
+
 # Photos used across the site. Replace any link with your own photo
 # (for example /assets/img/our-airport.jpg after uploading it to assets/img).
 images:

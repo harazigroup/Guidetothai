@@ -208,6 +208,7 @@ def build_pages():
             pay = SITE.get('payments') or {}
             body = (body.replace('{{checkout_url}}', esc(pay.get('checkout_url', '') if pay.get('stripe_publishable_key') else ''))
                         .replace('{{stripe_pk}}', esc(pay.get('stripe_publishable_key', '')))
+                        .replace('{{drivers_apply_url}}', esc((SITE.get('drivers') or {}).get('apply_url', '')))
                         .replace('{{whatsapp}}', esc(str(SITE['whatsapp']))))
             jsonld = []
             if slug != 'index':
@@ -423,6 +424,15 @@ def build_blog():
         SITEMAP.append((alternates, max(str(v.get('updated', v['date'])) for v in versions.values())))
 
 
+# ---------------------------------------------------------------- admin (driver review, not indexed)
+def build_admin():
+    cfg = SITE.get('drivers') or {}
+    src = read(os.path.join(C, 'admin', 'drivers.html'))
+    doc = (src.replace('{{supabase_url}}', esc(cfg.get('supabase_url', '')))
+              .replace('{{supabase_anon_key}}', esc(cfg.get('supabase_anon_key', ''))))
+    write('/admin/drivers/', doc)  # deliberately NOT added to SITEMAP
+
+
 # ---------------------------------------------------------------- extras
 def build_extras():
     for lang in LANGS:
@@ -442,7 +452,7 @@ def build_extras():
     sm = ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
           'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n%s\n</urlset>\n') % '\n'.join(urls)
     open(os.path.join(OUT, 'sitemap.xml'), 'w', encoding='utf-8').write(sm)
-    open(os.path.join(OUT, 'robots.txt'), 'w').write('User-agent: *\nAllow: /\n\nSitemap: %s/sitemap.xml\n' % (SITE_URL + BASE))
+    open(os.path.join(OUT, 'robots.txt'), 'w').write('User-agent: *\nAllow: /\nDisallow: /admin/\n\nSitemap: %s/sitemap.xml\n' % (SITE_URL + BASE))
     open(os.path.join(OUT, '.nojekyll'), 'w').write('')
     if SITE.get('custom_domain'):
         open(os.path.join(OUT, 'CNAME'), 'w').write(SITE['custom_domain'].strip() + '\n')
@@ -460,6 +470,7 @@ def main():
     build_work()
     build_partners()
     build_blog()
+    build_admin()
     build_extras()
     n = sum(len(f) for _, _, f in os.walk(OUT))
     print('Built %d files into _site/' % n)

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Driver applications – guidetothai admin</title>
+<link rel="icon" type="image/png" href="/assets/img/favicon.png">
+<link rel="stylesheet" href="/assets/css/admin.css">
+</head>
+<body>
+<main class="ad" id="ad" data-url="{{supabase_url}}" data-key="{{supabase_anon_key}}">
+<header class="ad-top"><h1>Driver applications</h1><div><span id="ad-user"></span> <button id="ad-out" class="ad-btn ad-ghost" hidden>Sign out</button></div></header>
+
+<section id="ad-login" hidden>
+  <form id="ad-login-form" class="ad-card">
+    <h2>Sign in</h2>
+    <label>Email<input type="email" name="email" required autocomplete="username"></label>
+    <label>Password<input type="password" name="password" required autocomplete="current-password"></label>
+    <p id="ad-login-err" class="ad-err" hidden></p>
+    <button class="ad-btn" type="submit">Sign in</button>
+  </form>
+</section>
+
+<section id="ad-app" hidden>
+  <div class="ad-bar">
+    <div id="ad-tabs" class="ad-tabs"></div>
+    <input id="ad-q" type="search" placeholder="Search name, phone, ref…">
+  </div>
+  <p id="ad-msg" class="ad-msg" hidden></p>
+  <div id="ad-list" class="ad-list"></div>
+</section>
+
+<p id="ad-cfg" class="ad-err" hidden>The admin page is not configured yet: add supabase_url and supabase_anon_key under "drivers" in site.yml.</p>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+<script src="/assets/js/driver-admin.js"></script>
+</body>
+</html>

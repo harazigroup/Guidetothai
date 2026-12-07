@@ -409,3 +409,13 @@ div.gt-svc .gt-svc-dot::before{display:none}
 .gt-logo{display:flex;align-items:center;justify-content:center;height:64px;min-width:120px;text-decoration:none;color:#16246b;font-weight:800;font-size:16px;filter:grayscale(1);opacity:.75;transition:filter .2s,opacity .2s}
 .gt-logo:hover{filter:none;opacity:1}.gt-logo img{max-height:56px;max-width:160px;object-fit:contain}
 @media (max-width:640px){.gt-logos-row{gap:14px 22px}.gt-logo{height:48px;min-width:90px;font-size:14px}.gt-logo img{max-height:42px;max-width:120px}}
+
+/* driver registration */
+.gt-dr-wrap{max-width:860px}.gt-dr-req{background:#f5f7ff;border:1px solid #e1e6fa;border-radius:16px;padding:18px 22px;margin-bottom:28px}
+.gt-dr-req ul{margin:8px 0 12px;padding-inline-start:20px;line-height:1.8}
+#gt-dr-form .gt-co-h{margin-top:28px}.gt-dr-chks{display:flex;gap:16px;flex-wrap:wrap}
+.gt-dr-chk{display:flex;gap:8px;align-items:center;font-weight:600;cursor:pointer}.gt-dr-permit{margin:14px 0}
+.gt-dr-langs{margin-top:16px}.gt-co-fld input[type=file]{padding:10px;font-size:14px}
+.gt-hp{position:absolute;width:0;height:0;opacity:0;overflow:hidden;border:0;padding:0;margin:0;pointer-events:none}
+.gt-co-done{background:#e9f8f1;border:1px solid #bfe8d4;border-radius:16px;padding:24px}
+#gt-dr-form .gt-co-btn{margin-top:18px;width:100%}

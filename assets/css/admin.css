@@ -1,0 +1,21 @@
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#f4f5fa;color:#1c2240}
+.ad{max-width:980px;margin:0 auto;padding:20px 16px 60px}
+.ad-top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+.ad-top h1{font-size:22px;margin:0;color:#16246b}#ad-user{font-size:13px;color:#667}
+.ad-card{background:#fff;border:1px solid #e3e6f2;border-radius:14px;padding:16px;margin-bottom:14px}
+#ad-login-form{max-width:380px;margin:40px auto;display:flex;flex-direction:column;gap:12px}
+label{display:flex;flex-direction:column;gap:4px;font-weight:600;font-size:14px}
+input,textarea{font:inherit;border:1.5px solid #dfe3f0;border-radius:10px;padding:10px 12px;width:100%}
+.ad-btn{font:inherit;font-weight:700;border:0;border-radius:10px;padding:10px 16px;background:#16246b;color:#fff;cursor:pointer}
+.ad-ghost{background:#eef0f8;color:#16246b}.ad-ok{background:#12805c}.ad-warn{background:#b7791f}.ad-bad{background:#c0392b}
+.ad-err,.ad-msg.bad{color:#c0392b}.ad-msg{color:#12805c;font-weight:600}
+.ad-bar{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:12px}.ad-bar input{max-width:260px}
+.ad-tabs{display:flex;gap:6px;flex-wrap:wrap}.ad-tab{font:inherit;border:1.5px solid #dfe3f0;background:#fff;border-radius:999px;padding:7px 14px;cursor:pointer}
+.ad-tab.on{background:#16246b;color:#fff;border-color:#16246b}.ad-tab b{margin-inline-start:4px}
+.ad-head{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}.ad-head h3{margin:0;font-size:17px}.ad-sub{font-size:12.5px;color:#778}
+.ad-pill{font-size:12px;font-weight:700;border-radius:999px;padding:4px 10px;background:#eef0f8}
+.s-approved{background:#d9f3e8;color:#12805c}.s-rejected{background:#f9dddb;color:#c0392b}.s-needs_info{background:#fbeccd;color:#b7791f}
+.ad-dl{display:grid;grid-template-columns:150px 1fr;gap:4px 12px;margin:12px 0}.ad-dl dt{color:#778;font-size:13px}.ad-dl dd{margin:0}
+.ad-docs{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}.ad-doc{font:inherit;font-size:13px;border:1.5px solid #c9cfe8;background:#fff;color:#16246b;border-radius:8px;padding:6px 10px;cursor:pointer}
+.ad-note{min-height:60px;margin:6px 0 10px}.ad-actions{display:flex;gap:8px;flex-wrap:wrap}.ad-del{margin-inline-start:auto}
+.ad-empty{color:#778;text-align:center;padding:30px}@media(max-width:600px){.ad-dl{grid-template-columns:1fr}}
