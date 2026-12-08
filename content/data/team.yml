@@ -7,17 +7,20 @@
 # To add a person: copy one block, change the slug and details, commit.
 # whatsapp: digits only with country code (the company number by default)
 # phone: personal number for calls, digits only with country code
+# org: optional, shown after the role on the card instead of guidetothai
 # photo: optional square photo in assets/img/team/ (initials are shown without one)
 # ---------------------------------------------------------------
 team:
   - slug: ahmed
     initials: AH
+    photo: "/assets/img/team/ahmed.webp"
+    org: "Al Harazi Group"
     whatsapp: "66638259901"
     phone: "66638259901"
     email: ""
-    en: {name: "Ahmed Mohammed Ahmed Al Harazi", role: "Director"}
-    ar: {name: "أحمد محمد أحمد الحرازي", role: "المدير"}
-    th: {name: "อาเหม็ด โมฮัมเหม็ด อาเหม็ด อัล ฮาราซี", role: "กรรมการผู้จัดการ"}
+    en: {name: "Ahmed Mohammed Ahmed Al Harazi", role: "Founder & Chairman, Al Harazi Group"}
+    ar: {name: "أحمد محمد أحمد الحرازي", role: "مؤسس ورئيس مجموعة الحرازي"}
+    th: {name: "อาเหม็ด โมฮัมเหม็ด อาเหม็ด อัล ฮาราซี", role: "ผู้ก่อตั้งและประธาน กลุ่มอัล ฮาราซี"}
 
   - slug: sharmani
     initials: AS

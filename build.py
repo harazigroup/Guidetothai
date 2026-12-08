@@ -337,7 +337,7 @@ def vcard(m):
              'N:%s;%s;;;' % (' '.join(parts[-2:]) if len(parts) > 2 else parts[-1], ' '.join(parts[:-2] if len(parts) > 2 else parts[:-1])),
              'FN:' + en['name'],
              'ORG:guidetothai - ' + SITE['company'].replace(',', '\\,'),
-             'TITLE:' + en['role'],
+             'TITLE:' + en['role'].replace(',', '\\,'),
              'TEL;TYPE=CELL,VOICE:+' + str(m['phone'])]
     if str(m['whatsapp']) != str(m['phone']):
         lines.append('TEL;TYPE=WORK:+' + str(m['whatsapp']))
@@ -433,7 +433,7 @@ def build_team():
 <main class="gc">
 <header class="gc-hero"><a href="{lang_path(lang, '/')}"><img src="/assets/img/logo.webp" alt="guidetothai" width="392" height="340"></a></header>
 <div class="gc-sun" aria-hidden="true"></div>
-<section class="gc-who">{photo}<h1>{esc(x['name'])}</h1>{sub}<p class="gc-role">{esc(x['role'])} <b>·</b> guidetothai</p></section>
+<section class="gc-who">{photo}<h1>{esc(x['name'])}</h1>{sub}<p class="gc-role">{esc(x['role'])}{'' if m.get('org') else ' <b>·</b> guidetothai'}</p></section>
 <nav class="gc-acts">
 <a class="gc-btn wa" href="https://wa.me/{esc(m['whatsapp'])}" target="_blank" rel="noopener">{ICON['wa']}<span>{esc(t['whatsapp'])}<small class="gt-ltr">{esc(fmt_phone(m['whatsapp']))}</small></span></a>
 <a class="gc-btn" href="tel:+{esc(m['phone'])}">{ICON['call']}<span>{esc(t['call'])}<small class="gt-ltr">{esc(fmt_phone(m['phone'], local=True))}</small></span></a>
