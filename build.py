@@ -112,7 +112,7 @@ def layout(lang, path, title, description, body, alternates, image=None, jsonld=
                         for l, p in alternates.items())
     if 'en' in alternates:
         alt_links += '<link rel="alternate" hreflang="x-default" href="%s">' % esc(abs_url(alternates['en']))
-    og_img = abs_url(img(image)) if image else SITE_URL + '/assets/img/logo.webp'
+    og_img = abs_url(img(image)) if image else SITE_URL + '/assets/img/og-logo.png'
     ld = [ORG] + (jsonld or [])
     ld_html = '<script type="application/ld+json">%s</script>' % json.dumps(
         {"@context": "https://schema.org", "@graph": ld}, ensure_ascii=False)
@@ -137,7 +137,7 @@ def layout(lang, path, title, description, body, alternates, image=None, jsonld=
 <meta property="og:url" content="{esc(canonical)}">
 <meta property="og:image" content="{esc(og_img)}">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#16246b">
+<meta name="theme-color" content="#0b2482">
 <link rel="icon" type="image/png" href="/assets/img/favicon.png">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -427,7 +427,7 @@ def build_team():
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:url" content="{esc(url)}">
-<meta property="og:image" content="{SITE_URL}/assets/img/logo.webp">
+<meta property="og:image" content="{SITE_URL}/assets/img/og-logo.png">
 <meta name="theme-color" content="#eef3fb" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0a1030" media="(prefers-color-scheme: dark)">
 <link rel="icon" type="image/png" href="/assets/img/favicon.png">
@@ -439,7 +439,7 @@ def build_team():
 </head>
 <body class="gc-body gc-{lang}">
 <main class="gc">
-<header class="gc-hero"><a href="{lang_path(lang, '/')}"><picture><source srcset="/assets/img/logo-dark.webp" media="(prefers-color-scheme: dark)"><img src="/assets/img/logo.webp" alt="guidetothai" width="392" height="340"></picture></a></header>
+<header class="gc-hero"><a href="{lang_path(lang, '/')}"><picture><source srcset="/assets/img/logo-dark.webp" media="(prefers-color-scheme: dark)"><img src="/assets/img/logo.webp" alt="guidetothai" width="520" height="477"></picture></a></header>
 <div class="gc-sun" aria-hidden="true"></div>
 <section class="gc-who">{photo}<h1>{esc(x['name'])}</h1>{sub}<p class="gc-role">{esc(x['role'])}{'' if m.get('org') else ' <b>·</b> guidetothai'}</p></section>
 <nav class="gc-acts">
