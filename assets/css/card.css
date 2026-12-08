@@ -45,9 +45,7 @@ body.gc-th{font-family:'Noto Sans Thai',Tajawal,system-ui,sans-serif}
 @media (prefers-color-scheme:dark){
 body.gc-body{background:linear-gradient(180deg,#0a1030,#060a22);color:#e8ecfb}
 .gc{background:#111a45;box-shadow:0 30px 60px -30px rgba(0,0,0,.8),0 0 0 1px #24306a}
-.gc-hero{background:#111a45;padding:22px 28px 18px}
-.gc-hero a{display:block;width:min(270px,80%);margin:0 auto;padding:14px 16px;background:#fff;border-radius:18px;box-shadow:0 12px 26px -16px rgba(0,0,0,.8)}
-.gc-hero img{width:100%}
+.gc-hero{background:#111a45}
 .gc-who h1{color:#fff}
 .gc-en,.gc-role,.gc-svc h2,.gc-qr p,.gc-foot{color:#aeb8e0}
 .gc-btn{background:#18235a;border-color:#2a3878;color:#eef1ff}

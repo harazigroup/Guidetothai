@@ -439,7 +439,7 @@ def build_team():
 </head>
 <body class="gc-body gc-{lang}">
 <main class="gc">
-<header class="gc-hero"><a href="{lang_path(lang, '/')}"><img src="/assets/img/logo.webp" alt="guidetothai" width="392" height="340"></a></header>
+<header class="gc-hero"><a href="{lang_path(lang, '/')}"><picture><source srcset="/assets/img/logo-dark.webp" media="(prefers-color-scheme: dark)"><img src="/assets/img/logo.webp" alt="guidetothai" width="392" height="340"></picture></a></header>
 <div class="gc-sun" aria-hidden="true"></div>
 <section class="gc-who">{photo}<h1>{esc(x['name'])}</h1>{sub}<p class="gc-role">{esc(x['role'])}{'' if m.get('org') else ' <b>·</b> guidetothai'}</p></section>
 <nav class="gc-acts">
