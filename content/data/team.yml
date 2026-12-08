@@ -7,6 +7,7 @@
 # To add a person: copy one block, change the slug and details, commit.
 # whatsapp: digits only with country code (the company number by default)
 # phone: personal number for calls, digits only with country code
+# photo: optional square photo in assets/img/team/ (initials are shown without one)
 # ---------------------------------------------------------------
 team:
   - slug: ahmed
@@ -20,6 +21,7 @@ team:
 
   - slug: sharmani
     initials: AS
+    photo: "/assets/img/team/sharmani.webp"
     whatsapp: "66638259901"
     phone: "66986044143"
     email: ""

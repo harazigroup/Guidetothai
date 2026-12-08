@@ -39,3 +39,4 @@ body.gc-th{font-family:'Noto Sans Thai',Tajawal,system-ui,sans-serif}
 .gc-lang a.on{background:#16246b;color:#fff;border-color:#16246b}
 @media (max-width:360px){.gc-acts{grid-template-columns:1fr}.gc-btn,.gc-btn.wa,.gc-btn.save{grid-column:auto}.gc-qr{grid-template-columns:1fr;justify-items:center;text-align:center}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.gc-photo{display:block;width:112px;height:112px;margin:0 auto 14px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 4px #fff,0 0 0 6px #f26a1b,0 14px 28px -14px rgba(22,36,107,.6)}

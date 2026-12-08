@@ -374,7 +374,9 @@ def build_team():
         for m in team:
             x = m[lang]
             sub = '' if lang == 'en' else '<div class="gt-tm-en">%s</div>' % esc(m['en']['name'])
-            cards += f'''<article class="gt-tm"><div class="gt-tm-top"><div class="gt-tm-av">{esc(m['initials'])}</div><div><h3 class="gt-tm-name">{esc(x['name'])}</h3>{sub}<div class="gt-tm-role">{esc(x['role'])}</div></div></div>
+            av = ('<img src="%s" alt="%s" width="72" height="72" loading="lazy" decoding="async">' % (esc(m['photo']), esc(x['name']))
+                  if m.get('photo') else esc(m['initials']))
+            cards += f'''<article class="gt-tm"><div class="gt-tm-top"><div class="gt-tm-av">{av}</div><div><h3 class="gt-tm-name">{esc(x['name'])}</h3>{sub}<div class="gt-tm-role">{esc(x['role'])}</div></div></div>
 <div class="gt-tm-actions"><a class="gt-tm-btn wa" href="https://wa.me/{esc(m['whatsapp'])}" target="_blank" rel="noopener">{ICON['wa']}<span>{esc(t['whatsapp'])}</span></a><a class="gt-tm-btn" href="tel:+{esc(m['phone'])}">{ICON['call']}<span class="gt-ltr">{esc(fmt_phone(m['phone']))}</span></a><a class="gt-tm-btn" href="{lang_path(lang, '/card/%s/' % m['slug'])}">{ICON['card']}<span>{esc(t['card'])}</span></a></div></article>'''
         body = f'''<section class="gt-ph gt-ph-work" style="--hero:url('{esc(img("bangkok-night"))}')"><div class="gt-ph-inner"><div class="gt-pill">{esc(t['pill'])}</div><h1 class="gt-ph-h">{esc(t['h1'])}</h1><p class="gt-ph-p">{esc(t['lead'])}</p></div></section>
 <section class="gt-sec"><div class="gt-wrap"><div class="gt-head"><h2 class="gt-h2">{esc(t['h2'])}</h2></div><div class="gt-tm-grid">{cards}</div></div></section>
@@ -395,6 +397,8 @@ def build_team():
             x = m[lang]
             url = abs_url(c_alt[lang])
             sub = '' if lang == 'en' else '<p class="gc-en">%s</p>' % esc(m['en']['name'])
+            photo = ('<img class="gc-photo" src="%s" alt="%s" width="112" height="112">' % (esc(m['photo']), esc(x['name']))
+                     if m.get('photo') else '')
             chips = ''.join('<span>%s</span>' % esc(s) for s in t['svc'])
             langs = ''.join('<a href="%s"%s>%s</a>' % (c_alt[l], ' class="on"' if l == lang else '', esc(I18N[l]['short'])) for l in LANGS)
             fonts = ('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800'
@@ -429,7 +433,7 @@ def build_team():
 <main class="gc">
 <header class="gc-hero"><a href="{lang_path(lang, '/')}"><img src="/assets/img/logo.webp" alt="guidetothai" width="392" height="340"></a></header>
 <div class="gc-sun" aria-hidden="true"></div>
-<section class="gc-who"><h1>{esc(x['name'])}</h1>{sub}<p class="gc-role">{esc(x['role'])} <b>·</b> guidetothai</p></section>
+<section class="gc-who">{photo}<h1>{esc(x['name'])}</h1>{sub}<p class="gc-role">{esc(x['role'])} <b>·</b> guidetothai</p></section>
 <nav class="gc-acts">
 <a class="gc-btn wa" href="https://wa.me/{esc(m['whatsapp'])}" target="_blank" rel="noopener">{ICON['wa']}<span>{esc(t['whatsapp'])}<small class="gt-ltr">{esc(fmt_phone(m['whatsapp']))}</small></span></a>
 <a class="gc-btn" href="tel:+{esc(m['phone'])}">{ICON['call']}<span>{esc(t['call'])}<small class="gt-ltr">{esc(fmt_phone(m['phone'], local=True))}</small></span></a>
