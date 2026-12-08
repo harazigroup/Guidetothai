@@ -99,7 +99,7 @@ ORG = {
     "telephone": "+" + str(SITE['whatsapp']),
     "foundingDate": str(SITE['founded']),
     "areaServed": "TH",
-    "address": {"@type": "PostalAddress", "addressCountry": "TH"},
+    "address": {"@type": "PostalAddress", "streetAddress": "351 Phatthanakan 39 Alley", "addressLocality": "Suan Luang, Bangkok", "postalCode": "10250", "addressCountry": "TH"},
     "knowsLanguage": ["ar", "en", "th"],
     "sameAs": ["https://instagram.com/" + SITE['instagram'], "https://www.tiktok.com/@" + SITE['tiktok']],
 }
@@ -351,7 +351,7 @@ def vcard(m):
     if m.get('email'):
         lines.append('EMAIL;TYPE=WORK:' + m['email'])
     lines += ['URL:' + SITE_URL + '/', 'X-SOCIALPROFILE;TYPE=instagram:https://instagram.com/' + SITE['instagram'],
-              'ADR;TYPE=WORK:;;18/574 The Base Garden Rama 9\\, Hua Mak;Bangkapi;Bangkok;10240;Thailand', 'END:VCARD']
+              'ADR;TYPE=WORK:;;351 Phatthanakan 39 Alley;Suan Luang;Bangkok;10250;Thailand', 'END:VCARD']
     return '\r\n'.join(lines) + '\r\n'
 
 
@@ -451,7 +451,7 @@ def build_team():
 </nav>
 <section class="gc-svc"><h2>{esc(t['services'])}</h2><div class="gc-chips">{chips}</div></section>
 <section class="gc-qr">{qr_svg(url)}<p>{esc(t['scan'])}</p></section>
-<footer class="gc-foot"><nav class="gc-lang">{langs}</nav><p>{esc(SITE['company'])} · Reg. {esc(SITE['registration'])}<br>18/574 The Base Garden Rama 9, Hua Mak, Bangkapi, Bangkok 10240</p></footer>
+<footer class="gc-foot"><nav class="gc-lang">{langs}</nav><p>{esc(SITE['company'])} · Reg. {esc(SITE['registration'])}<br>351 Phatthanakan 39 Alley, Suan Luang, Bangkok 10250</p></footer>
 </main>
 </body>
 </html>

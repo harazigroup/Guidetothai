@@ -465,3 +465,4 @@ div.gt-svc .gt-svc-dot::before{display:none}
 /* mid widths: menu on its own row so the logo, menu and Packages link never overflow */
 @media (min-width:768px) and (max-width:1365px){.gt-hdr-top{flex-wrap:wrap;row-gap:2px!important}.gt-nav2{order:3;flex:0 0 100%;justify-content:flex-start;justify-content:safe center;overflow-x:auto;scrollbar-width:none;padding-bottom:4px}.gt-nav2::-webkit-scrollbar{display:none}.gt-dd{position:static}.gt-dd-p{position:absolute;top:100%;min-width:280px;margin-top:0}}
 @media (max-width:600px){.gt-legal-toc{display:none}}
+.gt-foot-addr{margin:10px 0 0;line-height:1.6}
