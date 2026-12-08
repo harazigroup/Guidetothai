@@ -1,0 +1,72 @@
+# ---------------------------------------------------------------
+# Our team + online business cards
+# Each person gets:
+#   /team/                    (team page, all languages)
+#   /card/<slug>/             (online business card with QR)
+#   /card/<slug>.vcf          (save-contact file)
+# To add a person: copy one block, change the slug and details, commit.
+# whatsapp: digits only with country code (the company number by default)
+# phone: personal number for calls, digits only with country code
+# ---------------------------------------------------------------
+team:
+  - slug: ahmed
+    initials: AH
+    whatsapp: "66638259901"
+    phone: "66638259901"
+    email: ""
+    en: {name: "Ahmed Mohammed Ahmed Al Harazi", role: "Director"}
+    ar: {name: "أحمد محمد أحمد الحرازي", role: "المدير"}
+    th: {name: "อาเหม็ด โมฮัมเหม็ด อาเหม็ด อัล ฮาราซี", role: "กรรมการผู้จัดการ"}
+
+  - slug: sharmani
+    initials: AS
+    whatsapp: "66638259901"
+    phone: "66986044143"
+    email: ""
+    en: {name: "Ahmed Madhesh Al Sharmani", role: "Managing Partner"}
+    ar: {name: "أحمد مدهش الشرماني", role: "شريك إداري"}
+    th: {name: "อาเหม็ด มัดเฮช อัล ชาร์มานี", role: "หุ้นส่วนผู้จัดการ"}
+
+text:
+  en:
+    title: "Our Team | guidetothai"
+    description: "Meet the guidetothai team in Bangkok and save our contact cards."
+    pill: "Our Team"
+    h1: "The people who take care of you in Thailand"
+    lead: "Reach any of us directly on WhatsApp or by phone, or save our online business card."
+    h2: "Meet the team"
+    whatsapp: "WhatsApp"
+    call: "Call"
+    card: "Online card"
+    save: "Save contact"
+    scan: "Scan to open this card on your phone."
+    services: "What we arrange"
+    svc: ["Medical tourism", "Travel packages", "Hospital & clinic referrals", "Arabic interpreting", "Business services"]
+  ar:
+    title: "فريقنا | دليلك إلى تايلند"
+    description: "تعرّف على فريق دليلك إلى تايلند في بانكوك واحفظ بطاقات التواصل الخاصة بنا."
+    pill: "فريقنا"
+    h1: "الفريق اللي يهتم فيك في تايلند"
+    lead: "تواصل مع أي واحد منا مباشرة على الواتساب أو بالاتصال، أو احفظ بطاقته الأونلاين."
+    h2: "تعرّف على الفريق"
+    whatsapp: "واتساب"
+    call: "اتصال"
+    card: "البطاقة الأونلاين"
+    save: "احفظ جهة الاتصال"
+    scan: "امسح الرمز لفتح البطاقة على جوالك."
+    services: "خدماتنا"
+    svc: ["السياحة العلاجية", "الرحلات", "التنسيق مع المستشفيات", "الترجمة العربية", "خدمات الأعمال"]
+  th:
+    title: "ทีมของเรา | guidetothai"
+    description: "รู้จักทีม guidetothai ในกรุงเทพฯ และบันทึกนามบัตรออนไลน์ของเรา"
+    pill: "ทีมของเรา"
+    h1: "ทีมที่ดูแลคุณในประเทศไทย"
+    lead: "ติดต่อพวกเราได้โดยตรงทาง WhatsApp หรือโทรศัพท์ หรือบันทึกนามบัตรออนไลน์"
+    h2: "รู้จักทีมของเรา"
+    whatsapp: "WhatsApp"
+    call: "โทร"
+    card: "นามบัตรออนไลน์"
+    save: "บันทึกรายชื่อ"
+    scan: "สแกนเพื่อเปิดนามบัตรนี้บนโทรศัพท์"
+    services: "บริการของเรา"
+    svc: ["ท่องเที่ยวเชิงการแพทย์", "แพ็กเกจท่องเที่ยว", "ประสานงานโรงพยาบาล", "ล่ามภาษาอาหรับ", "บริการธุรกิจ"]

@@ -419,3 +419,18 @@ div.gt-svc .gt-svc-dot::before{display:none}
 .gt-hp{position:absolute;width:0;height:0;opacity:0;overflow:hidden;border:0;padding:0;margin:0;pointer-events:none}
 .gt-co-done{background:#e9f8f1;border:1px solid #bfe8d4;border-radius:16px;padding:24px}
 #gt-dr-form .gt-co-btn{margin-top:18px;width:100%}
+/* ---- team page ---- */
+.gt-tm-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.gt-tm{display:flex;flex-direction:column;gap:20px;padding:26px;border:1px solid #e6e9f3;border-radius:22px;background:#fff;color:#16204d;box-shadow:0 20px 40px -32px rgba(22,36,107,.45)}
+.gt-tm-top{display:flex;gap:16px;align-items:center}
+.gt-tm-av{flex:none;display:grid;place-items:center;width:72px;height:72px;border-radius:50%;background:linear-gradient(135deg,#16246b,#0aa4b0);color:#fff;font-size:26px;font-weight:800;box-shadow:0 0 0 3px #fff,0 0 0 5px #f26a1b}
+.gt-tm-name{margin:0;color:#16246b;font-size:22px;line-height:1.3;font-weight:800}
+.gt-tm-en{margin-top:2px;color:#5b648c;font-size:14px}
+.gt-tm-role{display:inline-block;margin-top:8px;padding:4px 12px;border-radius:999px;background:#fff1e8;color:#b8470a;font-size:13px;font-weight:700}
+.gt-tm-actions{display:flex;flex-wrap:wrap;gap:10px}
+.gt-tm-btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 16px;border:1px solid #dfe4f2;border-radius:999px;background:#f4f7fd;color:#16246b;font-size:15px;font-weight:700;text-decoration:none;transition:transform .2s,background-color .2s}
+.gt-tm-btn svg{width:18px;height:18px;flex:none}
+.gt-tm-btn.wa{background:#16246b;border-color:#16246b;color:#fff}
+.gt-tm-btn:hover{transform:translateY(-2px)}
+.gt-tm-btn:focus-visible{outline:3px solid #f26a1b;outline-offset:2px}
+@media (max-width:767px){.gt-tm-grid{grid-template-columns:1fr}.gt-tm{padding:20px}.gt-tm-btn{flex:1 1 auto;justify-content:center}}

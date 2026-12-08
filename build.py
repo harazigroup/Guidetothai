@@ -309,6 +309,144 @@ def build_partners():
     SITEMAP.append((alternates, TODAY))
 
 
+# ---------------------------------------------------------------- team + online cards
+def fmt_phone(d, local=False):
+    d = str(d)
+    rest = d[2:] if d.startswith('66') else d
+    if local:
+        return '0%s %s %s' % (rest[:2], rest[2:5], rest[5:])
+    return '+66 %s %s %s' % (rest[:2], rest[2:5], rest[5:])
+
+
+def qr_svg(url):
+    import qrcode
+    import qrcode.image.svg
+    q = qrcode.QRCode(error_correction=qrcode.constants.ERROR_CORRECT_M, border=2,
+                      image_factory=qrcode.image.svg.SvgPathImage)
+    q.add_data(url)
+    q.make(fit=True)
+    svg = q.make_image().to_string(encoding='unicode')
+    svg = re.sub(r'<\?xml[^>]*\?>', '', svg)
+    return svg.replace('<svg ', '<svg role="img" aria-label="QR" class="gc-qr-svg" ', 1)
+
+
+def vcard(m):
+    en = m['en']
+    parts = en['name'].split()
+    lines = ['BEGIN:VCARD', 'VERSION:3.0',
+             'N:%s;%s;;;' % (' '.join(parts[-2:]) if len(parts) > 2 else parts[-1], ' '.join(parts[:-2] if len(parts) > 2 else parts[:-1])),
+             'FN:' + en['name'],
+             'ORG:guidetothai - ' + SITE['company'].replace(',', '\\,'),
+             'TITLE:' + en['role'],
+             'TEL;TYPE=CELL,VOICE:+' + str(m['phone'])]
+    if str(m['whatsapp']) != str(m['phone']):
+        lines.append('TEL;TYPE=WORK:+' + str(m['whatsapp']))
+    if m.get('email'):
+        lines.append('EMAIL;TYPE=WORK:' + m['email'])
+    lines += ['URL:' + SITE_URL + '/', 'X-SOCIALPROFILE;TYPE=instagram:https://instagram.com/' + SITE['instagram'],
+              'ADR;TYPE=WORK:;;18/574 The Base Garden Rama 9\\, Hua Mak;Bangkapi;Bangkok;10240;Thailand', 'END:VCARD']
+    return '\r\n'.join(lines) + '\r\n'
+
+
+ICON = {
+    'wa': '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg>',
+    'call': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>',
+    'web': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>',
+    'ig': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>',
+    'save': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6M22 11h-6"/></svg>',
+    'card': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M6 10h6M6 14h4"/></svg>',
+}
+
+
+def build_team():
+    data = yaml.safe_load(open(os.path.join(C, 'data', 'team.yml'), encoding='utf-8'))
+    team = data['team']
+    os.makedirs(os.path.join(OUT, 'card'), exist_ok=True)
+    for m in team:
+        open(os.path.join(OUT, 'card', m['slug'] + '.vcf'), 'w', encoding='utf-8', newline='').write(vcard(m))
+
+    # team page
+    rest = '/team/'
+    alternates = {l: lang_path(l, rest) for l in LANGS}
+    for lang in LANGS:
+        t = data['text'][lang]
+        cards = ''
+        for m in team:
+            x = m[lang]
+            sub = '' if lang == 'en' else '<div class="gt-tm-en">%s</div>' % esc(m['en']['name'])
+            cards += f'''<article class="gt-tm"><div class="gt-tm-top"><div class="gt-tm-av">{esc(m['initials'])}</div><div><h3 class="gt-tm-name">{esc(x['name'])}</h3>{sub}<div class="gt-tm-role">{esc(x['role'])}</div></div></div>
+<div class="gt-tm-actions"><a class="gt-tm-btn wa" href="https://wa.me/{esc(m['whatsapp'])}" target="_blank" rel="noopener">{ICON['wa']}<span>{esc(t['whatsapp'])}</span></a><a class="gt-tm-btn" href="tel:+{esc(m['phone'])}">{ICON['call']}<span class="gt-ltr">{esc(fmt_phone(m['phone']))}</span></a><a class="gt-tm-btn" href="{lang_path(lang, '/card/%s/' % m['slug'])}">{ICON['card']}<span>{esc(t['card'])}</span></a></div></article>'''
+        body = f'''<section class="gt-ph gt-ph-work" style="--hero:url('{esc(img("bangkok-night"))}')"><div class="gt-ph-inner"><div class="gt-pill">{esc(t['pill'])}</div><h1 class="gt-ph-h">{esc(t['h1'])}</h1><p class="gt-ph-p">{esc(t['lead'])}</p></div></section>
+<section class="gt-sec"><div class="gt-wrap"><div class="gt-head"><h2 class="gt-h2">{esc(t['h2'])}</h2></div><div class="gt-tm-grid">{cards}</div></div></section>
+{partial('cta', lang)}'''
+        people = [{"@type": "Person", "name": m['en']['name'], "jobTitle": m['en']['role'], "worksFor": {"@id": SITE_URL + "/#org"},
+                   "url": abs_url('/card/%s/' % m['slug'])} for m in team]
+        jsonld = [breadcrumbs(lang, [(I18N[lang]['home'], lang_path(lang, '/')), (t['pill'], alternates[lang])])] + people
+        write(alternates[lang], layout(lang, alternates[lang], t['title'], t['description'], body, alternates,
+                                       image='bangkok-night', jsonld=jsonld))
+    SITEMAP.append((alternates, TODAY))
+
+    # one online card per person and language (standalone page, not in the sitemap)
+    for m in team:
+        c_alt = {l: lang_path(l, '/card/%s/' % m['slug']) for l in LANGS}
+        for lang in LANGS:
+            t = data['text'][lang]
+            T = I18N[lang]
+            x = m[lang]
+            url = abs_url(c_alt[lang])
+            sub = '' if lang == 'en' else '<p class="gc-en">%s</p>' % esc(m['en']['name'])
+            chips = ''.join('<span>%s</span>' % esc(s) for s in t['svc'])
+            langs = ''.join('<a href="%s"%s>%s</a>' % (c_alt[l], ' class="on"' if l == lang else '', esc(I18N[l]['short'])) for l in LANGS)
+            fonts = ('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800'
+                     + ('&family=Noto+Sans+Thai:wght@400;500;700' if lang == 'th' else '') + '&display=swap')
+            title = '%s | guidetothai' % x['name']
+            desc = '%s · %s · guidetothai' % (x['name'], x['role'])
+            doc = f'''<!doctype html>
+<html lang="{T['html_lang']}" dir="{T['dir']}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="only light">
+<title>{esc(title)}</title>
+<meta name="description" content="{esc(desc)}">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="{esc(url)}">
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="guidetothai">
+<meta property="og:title" content="{esc(title)}">
+<meta property="og:description" content="{esc(desc)}">
+<meta property="og:url" content="{esc(url)}">
+<meta property="og:image" content="{SITE_URL}/assets/img/logo.webp">
+<meta name="theme-color" content="#16246b">
+<link rel="icon" type="image/png" href="/assets/img/favicon.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="{fonts}">
+<link rel="stylesheet" href="/assets/css/card.css">
+</head>
+<body class="gc-body gc-{lang}">
+<main class="gc">
+<header class="gc-hero"><a href="{lang_path(lang, '/')}"><img src="/assets/img/logo.webp" alt="guidetothai" width="392" height="340"></a></header>
+<div class="gc-sun" aria-hidden="true"></div>
+<section class="gc-who"><h1>{esc(x['name'])}</h1>{sub}<p class="gc-role">{esc(x['role'])} <b>·</b> guidetothai</p></section>
+<nav class="gc-acts">
+<a class="gc-btn wa" href="https://wa.me/{esc(m['whatsapp'])}" target="_blank" rel="noopener">{ICON['wa']}<span>{esc(t['whatsapp'])}<small class="gt-ltr">{esc(fmt_phone(m['whatsapp']))}</small></span></a>
+<a class="gc-btn" href="tel:+{esc(m['phone'])}">{ICON['call']}<span>{esc(t['call'])}<small class="gt-ltr">{esc(fmt_phone(m['phone'], local=True))}</small></span></a>
+<a class="gc-btn" href="{lang_path(lang, '/')}">{ICON['web']}<span>Website<small>guidetothai.co</small></span></a>
+<a class="gc-btn" href="https://instagram.com/{esc(SITE['instagram'])}" target="_blank" rel="noopener">{ICON['ig']}<span>Instagram<small>@{esc(SITE['instagram'])}</small></span></a>
+<a class="gc-btn save" href="/card/{esc(m['slug'])}.vcf" download="{esc(m['slug'])}-guidetothai.vcf">{ICON['save']}<span>{esc(t['save'])}</span></a>
+</nav>
+<section class="gc-svc"><h2>{esc(t['services'])}</h2><div class="gc-chips">{chips}</div></section>
+<section class="gc-qr">{qr_svg(url)}<p>{esc(t['scan'])}</p></section>
+<footer class="gc-foot"><nav class="gc-lang">{langs}</nav><p>{esc(SITE['company'])} · Reg. {esc(SITE['registration'])}<br>18/574 The Base Garden Rama 9, Hua Mak, Bangkapi, Bangkok 10240</p></footer>
+</main>
+</body>
+</html>
+'''
+            write(c_alt[lang], doc)
+
+
 # ---------------------------------------------------------------- blog
 def load_posts():
     posts = []
@@ -469,6 +607,7 @@ def main():
     build_pages()
     build_work()
     build_partners()
+    build_team()
     build_blog()
     build_admin()
     build_extras()
