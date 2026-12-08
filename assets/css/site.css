@@ -440,3 +440,28 @@ div.gt-svc .gt-svc-dot::before{display:none}
 .gt-brand img{display:block;height:46px;width:auto}
 .gt-brand-f img{display:block;height:52px;width:auto;max-width:100%}
 @media (max-width:767px){.gt-brand img{height:36px}.gt-brand-f img{height:44px}}
+/* ---- legal pages ---- */
+.gt-legal-sec{padding-top:56px}
+.gt-legal{display:grid;grid-template-columns:260px minmax(0,1fr);gap:48px;align-items:start}
+.gt-legal-date{grid-column:1/-1;margin:0;color:#5b648c;font-size:15px}
+.gt-legal-toc{position:sticky;top:96px;display:flex;flex-direction:column;gap:4px;padding:18px;border:1px solid #e6e9f3;border-radius:16px;background:#f4f7fd}
+.gt-legal-toc-h{margin-bottom:6px;color:#0b2482;font-weight:800}
+.gt-legal-toc a{padding:5px 8px;border-radius:8px;color:#3c4570;font-size:14px;text-decoration:none}
+.gt-legal-toc a:hover{background:#fff;color:#0b2482}
+.gt-legal-body{max-width:760px;color:#2a3358;font-size:17px;line-height:1.85}
+.gt-legal-body section{scroll-margin-top:96px;margin-bottom:36px}
+.gt-legal-body h2{margin:0 0 12px;color:#0b2482;font-size:26px;line-height:1.35;font-weight:800}
+.gt-legal-body p{margin:0 0 12px}
+.gt-legal-body ul{margin:0 0 12px;padding-inline-start:22px}
+.gt-legal-body li{margin-bottom:6px}
+.gt-legal-body a{color:#0b2482;font-weight:700}
+.gt-legal-t{width:100%;border-collapse:collapse;font-size:15.5px;line-height:1.6}
+.gt-legal-t th,.gt-legal-t td{padding:10px 12px;border-bottom:1px solid #e6e9f3;text-align:start;vertical-align:top}
+.gt-legal-t th{background:#f4f7fd;color:#0b2482}
+.gt-copy-links{display:inline-flex;flex-wrap:wrap;gap:6px 14px;margin-inline-start:14px}
+.gt-copy-links a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+@media (max-width:991px){.gt-legal{grid-template-columns:1fr;gap:24px}.gt-legal-toc{position:static}}
+@media (max-width:600px){.gt-legal-body{font-size:16px}.gt-legal-body h2{font-size:22px}.gt-legal-t thead{display:none}.gt-legal-t tr{display:block;padding:8px 0;border-bottom:1px solid #e6e9f3}.gt-legal-t td{display:block;border:0;padding:2px 0}.gt-legal-t td:first-child{font-weight:700}.gt-copy-links{margin-inline-start:0;margin-top:6px}}
+/* mid widths: menu on its own row so the logo, menu and Packages link never overflow */
+@media (min-width:768px) and (max-width:1365px){.gt-hdr-top{flex-wrap:wrap;row-gap:2px!important}.gt-nav2{order:3;flex:0 0 100%;justify-content:flex-start;justify-content:safe center;overflow-x:auto;scrollbar-width:none;padding-bottom:4px}.gt-nav2::-webkit-scrollbar{display:none}.gt-dd{position:static}.gt-dd-p{position:absolute;top:100%;min-width:280px;margin-top:0}}
+@media (max-width:600px){.gt-legal-toc{display:none}}
