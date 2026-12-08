@@ -1,5 +1,5 @@
 /* Online business card (/card/<slug>/) */
-:root{color-scheme:only light}
+:root{color-scheme:light dark}
 *{box-sizing:border-box;min-width:0}
 body.gc-body{margin:0;min-height:100vh;background:linear-gradient(180deg,#eef3fb,#e3eaf7);color:#16204d;font:16px/1.55 Tajawal,system-ui,sans-serif;display:flex;justify-content:center;padding:clamp(16px,4vw,48px) 16px}
 body.gc-th{font-family:'Noto Sans Thai',Tajawal,system-ui,sans-serif}
@@ -40,3 +40,27 @@ body.gc-th{font-family:'Noto Sans Thai',Tajawal,system-ui,sans-serif}
 @media (max-width:360px){.gc-acts{grid-template-columns:1fr}.gc-btn,.gc-btn.wa,.gc-btn.save{grid-column:auto}.gc-qr{grid-template-columns:1fr;justify-items:center;text-align:center}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 .gc-photo{display:block;width:112px;height:112px;margin:0 auto 14px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 4px #fff,0 0 0 6px #f26a1b,0 14px 28px -14px rgba(22,36,107,.6)}
+
+/* Dark mode: our own night design, so phones (e.g. Samsung Internet) do not force-invert the colours */
+@media (prefers-color-scheme:dark){
+body.gc-body{background:linear-gradient(180deg,#0a1030,#060a22);color:#e8ecfb}
+.gc{background:#111a45;box-shadow:0 30px 60px -30px rgba(0,0,0,.8),0 0 0 1px #24306a}
+.gc-hero{background:#111a45;padding:22px 28px 18px}
+.gc-hero a{display:block;width:min(270px,80%);margin:0 auto;padding:14px 16px;background:#fff;border-radius:18px;box-shadow:0 12px 26px -16px rgba(0,0,0,.8)}
+.gc-hero img{width:100%}
+.gc-who h1{color:#fff}
+.gc-en,.gc-role,.gc-svc h2,.gc-qr p,.gc-foot{color:#aeb8e0}
+.gc-btn{background:#18235a;border-color:#2a3878;color:#eef1ff}
+.gc-btn small{color:#aeb8e0}
+.gc-btn svg{color:#36d0dc}
+.gc-btn.wa{background:#2a46d6;border-color:#2a46d6}
+.gc-btn.wa small{color:#dbe2ff}
+.gc-btn.save{background:#f26a1b;border-color:#f26a1b}
+.gc-chips span{background:#2a1c14;border-color:#5a3517;color:#ffc79c}
+.gc-qr{border-color:#36d0dc}
+.gc-qr-svg{background:#fff;border-radius:10px;padding:6px}
+.gc-qr-svg path{fill:#16246b}
+.gc-lang a{border-color:#2a3878;color:#dbe2ff}
+.gc-lang a.on{background:#2a46d6;border-color:#2a46d6;color:#fff}
+.gc-photo{box-shadow:0 0 0 4px #111a45,0 0 0 6px #f26a1b,0 14px 28px -14px rgba(0,0,0,.8)}
+}
