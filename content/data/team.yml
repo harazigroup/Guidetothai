@@ -28,9 +28,9 @@ team:
     whatsapp: "66638259901"
     phone: "66986044143"
     email: ""
-    en: {name: "Ahmed Madhesh Al Sharmani", role: "Managing Partner"}
-    ar: {name: "أحمد مدهش الشرماني", role: "شريك إداري"}
-    th: {name: "อาเหม็ด มัดเฮช อัล ชาร์มานี", role: "หุ้นส่วนผู้จัดการ"}
+    en: {name: "Ahmed Abdo Mudhsh Al-Sharmani", role: "Managing Partner"}
+    ar: {name: "أحمد عبده مدهش الشرماني", role: "شريك إداري"}
+    th: {name: "อาเหม็ด อับโด มุดฮัช อัล-ชาร์มานี", role: "หุ้นส่วนผู้จัดการ"}
 
 text:
   en:

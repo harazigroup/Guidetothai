@@ -330,11 +330,18 @@ def qr_svg(url):
     return svg.replace('<svg ', '<svg role="img" aria-label="QR" class="gc-qr-svg" ', 1)
 
 
+def surname_given(parts):
+    """'Ahmed ... Al Harazi' or 'Ahmed ... Al-Sharmani' -> (surname, given names)."""
+    if len(parts) > 2 and parts[-2].lower() == 'al':
+        return ' '.join(parts[-2:]), ' '.join(parts[:-2])
+    return parts[-1], ' '.join(parts[:-1])
+
+
 def vcard(m):
     en = m['en']
     parts = en['name'].split()
     lines = ['BEGIN:VCARD', 'VERSION:3.0',
-             'N:%s;%s;;;' % (' '.join(parts[-2:]) if len(parts) > 2 else parts[-1], ' '.join(parts[:-2] if len(parts) > 2 else parts[:-1])),
+             'N:%s;%s;;;' % surname_given(parts),
              'FN:' + en['name'],
              'ORG:guidetothai - ' + SITE['company'].replace(',', '\\,'),
              'TITLE:' + en['role'].replace(',', '\\,'),
