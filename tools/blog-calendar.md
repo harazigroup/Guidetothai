@@ -16,7 +16,7 @@ Rules for every post:
 
 ## Topics (top = next)
 - [x] 2026-12-24 stem-cell-therapy-thailand-what-to-check — Stem cell therapy in Thailand: what is allowed and what to check (medical)
-- [ ] health-checkup-bangkok-cost — Full health check-up in Bangkok: what it includes and typical prices (medical)
+- [x] 2026-12-25 health-checkup-bangkok-cost — Full health check-up in Bangkok: what it includes and typical prices (medical)
 - [ ] ramadan-in-bangkok-guide — Ramadan in Bangkok: mosques, halal food and iftar spots (travel) — publish before mid-January 2027
 - [ ] ivf-thailand-cost-steps — IVF in Thailand: steps, timeline and costs (medical, link /ivf/)
 - [ ] suvarnabhumi-vip-fast-track — Suvarnabhumi airport VIP fast track: how it works (travel, link /vip-airport/)
