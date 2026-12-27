@@ -19,7 +19,7 @@ Rules for every post:
 - [x] 2026-12-25 health-checkup-bangkok-cost — Full health check-up in Bangkok: what it includes and typical prices (medical)
 - [x] 2026-12-26 ramadan-in-bangkok-guide — Ramadan in Bangkok: mosques, halal food and iftar spots (travel) — publish before mid-January 2027
 - [x] 2026-12-27 ivf-thailand-cost-steps — IVF in Thailand: steps, timeline and costs (medical, link /ivf/)
-- [ ] suvarnabhumi-vip-fast-track — Suvarnabhumi airport VIP fast track: how it works (travel, link /vip-airport/)
+- [x] 2026-12-28 suvarnabhumi-vip-fast-track — Suvarnabhumi airport VIP fast track: how it works (travel, link /vip-airport/)
 - [ ] thailand-medical-visa-gulf — Medical treatment visa for Gulf citizens (visas)
 - [ ] halal-restaurants-bangkok — Halal restaurants in Bangkok by area (travel)
 - [ ] foreign-business-act-49-percent — Foreign Business Act and the 49% rule explained (business, link /business/)
