@@ -20,8 +20,8 @@ Rules for every post:
 - [x] 2026-12-26 ramadan-in-bangkok-guide — Ramadan in Bangkok: mosques, halal food and iftar spots (travel) — publish before mid-January 2027
 - [x] 2026-12-27 ivf-thailand-cost-steps — IVF in Thailand: steps, timeline and costs (medical, link /ivf/)
 - [x] 2026-12-28 suvarnabhumi-vip-fast-track — Suvarnabhumi airport VIP fast track: how it works (travel, link /vip-airport/)
-- [ ] thailand-medical-visa-gulf — Medical treatment visa for Gulf citizens (visas)
-- [ ] halal-restaurants-bangkok — Halal restaurants in Bangkok by area (travel)
+- [~] thailand-medical-visa-gulf — Medical treatment visa for Gulf citizens (visas) — skipped 2026-12-29: already covered by 2026-10-11-medical-treatment-in-thailand-visa-checkup
+- [x] 2026-12-29 halal-restaurants-bangkok — Halal restaurants in Bangkok by area (travel)
 - [ ] foreign-business-act-49-percent — Foreign Business Act and the 49% rule explained (business, link /business/)
 - [ ] shipping-thailand-to-gcc — Shipping goods from Thailand to the Gulf: sea vs air (business, link /shipping/)
 - [ ] phuket-or-krabi-families — Phuket or Krabi for families (travel)
