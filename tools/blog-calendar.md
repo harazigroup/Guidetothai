@@ -22,8 +22,8 @@ Rules for every post:
 - [x] 2026-12-28 suvarnabhumi-vip-fast-track — Suvarnabhumi airport VIP fast track: how it works (travel, link /vip-airport/)
 - [~] thailand-medical-visa-gulf — Medical treatment visa for Gulf citizens (visas) — skipped 2026-12-29: already covered by 2026-10-11-medical-treatment-in-thailand-visa-checkup
 - [x] 2026-12-29 halal-restaurants-bangkok — Halal restaurants in Bangkok by area (travel)
-- [ ] foreign-business-act-49-percent — Foreign Business Act and the 49% rule explained (business, link /business/)
-- [ ] shipping-thailand-to-gcc — Shipping goods from Thailand to the Gulf: sea vs air (business, link /shipping/)
+- [~] foreign-business-act-49-percent — Foreign Business Act and the 49% rule explained (business, link /business/) — skipped 2026-12-30: already covered by 2026-10-11-open-company-in-thailand-foreigner-guide
+- [x] 2026-12-30 shipping-thailand-to-gcc — Shipping goods from Thailand to the Gulf: sea vs air (business, link /shipping/)
 - [ ] phuket-or-krabi-families — Phuket or Krabi for families (travel)
 - [ ] dental-implants-bangkok — Dental implants in Bangkok: process, time and costs (medical)
 - [ ] knee-replacement-thailand — Knee replacement in Thailand: what to expect (medical)
