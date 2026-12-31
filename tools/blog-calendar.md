@@ -25,7 +25,7 @@ Rules for every post:
 - [~] foreign-business-act-49-percent — Foreign Business Act and the 49% rule explained (business, link /business/) — skipped 2026-12-30: already covered by 2026-10-11-open-company-in-thailand-foreigner-guide
 - [x] 2026-12-30 shipping-thailand-to-gcc — Shipping goods from Thailand to the Gulf: sea vs air (business, link /shipping/)
 - [x] 2026-12-31 phuket-or-krabi-families — Phuket or Krabi for families (travel)
-- [ ] dental-implants-bangkok — Dental implants in Bangkok: process, time and costs (medical)
+- [x] 2027-01-01 dental-implants-bangkok — Dental implants in Bangkok: process, time and costs (medical)
 - [ ] knee-replacement-thailand — Knee replacement in Thailand: what to expect (medical)
 - [ ] bariatric-surgery-thailand — Weight-loss surgery in Thailand (medical)
 - [ ] egg-freezing-thailand — Egg freezing in Thailand (medical, link /ivf/)
