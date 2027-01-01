@@ -26,7 +26,7 @@ Rules for every post:
 - [x] 2026-12-30 shipping-thailand-to-gcc — Shipping goods from Thailand to the Gulf: sea vs air (business, link /shipping/)
 - [x] 2026-12-31 phuket-or-krabi-families — Phuket or Krabi for families (travel)
 - [x] 2027-01-01 dental-implants-bangkok — Dental implants in Bangkok: process, time and costs (medical)
-- [ ] knee-replacement-thailand — Knee replacement in Thailand: what to expect (medical)
+- [x] 2027-01-02 knee-replacement-thailand — Knee replacement in Thailand: what to expect (medical)
 - [ ] bariatric-surgery-thailand — Weight-loss surgery in Thailand (medical)
 - [ ] egg-freezing-thailand — Egg freezing in Thailand (medical, link /ivf/)
 - [ ] pgt-embryo-testing-explained — Embryo genetic testing (PGT) explained (medical, link /ivf/)
