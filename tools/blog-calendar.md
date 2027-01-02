@@ -27,6 +27,10 @@ Rules for every post:
 - [x] 2026-12-31 phuket-or-krabi-families — Phuket or Krabi for families (travel)
 - [x] 2027-01-01 dental-implants-bangkok — Dental implants in Bangkok: process, time and costs (medical)
 - [x] 2027-01-02 knee-replacement-thailand — Knee replacement in Thailand: what to expect (medical)
+- [ ] dtv-visa-thailand — Destination Thailand Visa (DTV) explained: who qualifies, official fee, 5-year validity, 180-day stays, documents, applying from the Gulf (visas, link /visas/)
+- [ ] metv-visa-thailand — Multiple Entry Tourist Visa (METV): official fee, validity, stay per entry, who should choose it (visas, link /visas/)
+- [ ] dtv-vs-metv-vs-visa-exemption — Which Thailand visa fits you: visa exemption vs METV vs DTV, with a comparison table (visas, link /visas/ and /vip-airport/ for fast track on arrival)
+  Note for these three: use only official fees from the Thai e-Visa site (thaievisa.go.th) or Thai embassies, with sources. Do not copy other agencies' package prices. Say our service fee is quoted on WhatsApp.
 - [ ] bariatric-surgery-thailand — Weight-loss surgery in Thailand (medical)
 - [ ] egg-freezing-thailand — Egg freezing in Thailand (medical, link /ivf/)
 - [ ] pgt-embryo-testing-explained — Embryo genetic testing (PGT) explained (medical, link /ivf/)
@@ -37,7 +41,6 @@ Rules for every post:
 - [ ] bangkok-shopping-malls — Bangkok shopping malls guide (travel)
 - [ ] chiang-mai-families — Chiang Mai for families (travel)
 - [ ] thailand-privilege-visa — Thailand Privilege (long-stay) visa options (visas)
-- [ ] dtv-visa-thailand — Destination Thailand Visa (DTV) explained (visas)
 - [ ] open-bank-account-thailand-foreigner — Opening a bank account in Thailand as a foreigner (business)
 - [ ] import-thai-products-gcc — Importing Thai products to Oman and Saudi Arabia (business, link /shipping/)
 - [ ] hbot-hyperbaric-oxygen — Hyperbaric oxygen therapy (HBOT): what it is and who it suits (medical)
