@@ -167,20 +167,25 @@ def main():
     out.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory() as t:
         tmp = Path(t)
-        n = len(spec['reel']['scenes'])
+        reel = bool(spec.get('reel')) and '--no-reel' not in sys.argv
         pages = {'post1.png': (post1(spec['post1']), 1080, 1350), 'post2.png': (post2(spec['post2']), 1080, 1350)}
-        pages_r = {f'scene{i}.png': (scene(sc, i, n), 1080, 1920) for i, sc in enumerate(spec['reel']['scenes'])}
         asyncio.run(render(pages, out))
-        asyncio.run(render(pages_r, tmp))
-        voiced = build_reel(spec, out, tmp)
+        voiced = None
+        if reel:
+            n = len(spec['reel']['scenes'])
+            pages_r = {f'scene{i}.png': (scene(sc, i, n), 1080, 1920) for i, sc in enumerate(spec['reel']['scenes'])}
+            asyncio.run(render(pages_r, tmp))
+            voiced = build_reel(spec, out, tmp)
     c = spec.get('captions', {})
     tags = ' '.join(c.get('hashtags', []))
     (out / 'captions.md').write_text(
         f"# {spec.get('date','')} — {spec.get('article_title','')}\n\nArticle: {spec.get('article_url','')}\n\n"
         f"## Post 1 (Instagram)\n\n{c.get('post1','')}\n\n{tags}\n\n"
         f"## Post 2 (Instagram)\n\n{c.get('post2','')}\n\n{tags}\n\n"
-        f"## Reel (Instagram Reels + TikTok)\n\n{c.get('reel','')}\n\n{tags}\n", encoding='utf-8')
-    print(json.dumps({'out': str(out), 'voiced': voiced, 'reel_seconds': round(dur(out / 'reel.mp4'), 1),
+        + (f"## Reel (Instagram Reels + TikTok)\n\n{c.get('reel','')}\n\n{tags}\n\n" if reel else '')
+        + (("## نقاط فيديو اليوم (تصوّرها بنفسك)\n\n" + ''.join(f"- {t}\n" for t in spec['talk']) + "\n") if spec.get('talk') else ''),
+        encoding='utf-8')
+    print(json.dumps({'out': str(out), 'voiced': voiced, 'reel_seconds': round(dur(out / 'reel.mp4'), 1) if reel else None,
                       'files': sorted(p.name for p in out.iterdir())}, ensure_ascii=False))
 
 

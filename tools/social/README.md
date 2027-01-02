@@ -6,9 +6,9 @@
 |---|---|---|
 | post1.png | 1080×1350 | Instagram post: hook / cover |
 | post2.png | 1080×1350 | Instagram post: checklist / key facts |
-| reel.mp4 | 1080×1920, 30–50 s, Arabic voiceover | Instagram Reels + TikTok |
-| reel-cover.png | 1080×1920 | cover frame for the reel |
-| captions.md | — | captions + hashtags for each |
+| captions.md | — | captions + hashtags, and talking points for the owner's own daily video |
+
+The daily run makes posts only (no reel). A voiced reel is still possible: add a `reel` block to the spec (see git history of specs/2027-01-02.json).
 
 ## Run
 
@@ -28,7 +28,8 @@ See `specs/2027-01-02.json` for a full example.
 
 - `post1`: `kicker`, `title` (≤ 45 chars), `highlight` (WHOLE words copied exactly from the title, shown in orange), `subtitle` (≤ 140 chars), `cta`.
 - `post2`: `kicker`, `title`, `items` (3–5 short lines, ≤ 48 chars each), `note` (optional), `footer`.
-- `reel.voice`: `male` | `female`. `reel.scenes`: 5–6 scenes. Each: `text` (≤ 30 chars, big), `highlight` (whole words from `text`), `sub` (≤ 80 chars), `say` (the voiceover line, Gulf-friendly Arabic, ≤ 2 short sentences). The last scene has `"cta": true` and shows the WhatsApp number and site.
-- `captions`: `post1`, `post2`, `reel` (Arabic, end with the WhatsApp number written +66638259901 with no spaces), `hashtags` (6–8).
+- `talk`: 4–6 short Arabic talking points for the owner's own daily video about the article (hook first, WhatsApp call to action last).
+- optional `reel.voice`: `male` | `female`. `reel.scenes`: 5–6 scenes. Each: `text` (≤ 30 chars, big), `highlight` (whole words from `text`), `sub` (≤ 80 chars), `say` (the voiceover line, Gulf-friendly Arabic, ≤ 2 short sentences). The last scene has `"cta": true` and shows the WhatsApp number and site.
+- `captions`: `post1`, `post2` (Arabic, end with the WhatsApp number written +66638259901 with no spaces), `hashtags` (6–8).
 
 Rules: every fact must come from the day's article. Medical: no cure or guaranteed result, results vary, the doctor decides, never advise stopping medicines.
